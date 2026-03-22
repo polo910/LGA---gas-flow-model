@@ -1,0 +1,3 @@
+C:/Users/Mikołaj/CLionProjects/LGA/cmake-build-debug/CMakeFiles/LGA.dir
+C:/Users/Mikołaj/CLionProjects/LGA/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Mikołaj/CLionProjects/LGA/cmake-build-debug/CMakeFiles/rebuild_cache.dir

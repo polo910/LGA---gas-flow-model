@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CMakeFiles\\LGA.dir\\main.cpp.obj",
+            "outputs": [
+                "C:\\Users\\Mikołaj\\CLionProjects\\LGA\\cmake-build-debug\\vc140.pdb",
+                "CMakeFiles\\LGA.dir\\main.cpp.obj.ddi"
+            ],
+            "requires": []
+        }
+    ]
+}
